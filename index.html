@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Encuestas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Panel de Administración de Encuestas</h1>
+
+    <h2>Registrar Participante</h2>
+    <form id="formParticipante">
+      <input type="email" id="pCorreo" placeholder="Correo" required><br>
+      <input type="text" id="pNombre" placeholder="Nombre" required><br>
+      <input type="text" id="pApellido" placeholder="Apellido" required><br>
+      <input type="text" id="pCampo1" placeholder="Campo1"><br>
+      <input type="text" id="pCampo2" placeholder="Campo2"><br>
+      <button type="submit">Agregar participante</button>
+    </form>
+
+    <hr>
+
+    <h2>Registrar Cargo / Pregunta</h2>
+    <form id="formCargo">
+      <input type="text" id="cargo" placeholder="Nombre del cargo o pregunta" required>
+      <input type="text" id="opciones" placeholder="Opciones separadas por coma (incluye 'No sé', 'Ninguno' si querés)" required>
+      <button type="submit">Guardar cargo/pregunta</button>
+    </form>
+
+    <hr>
+
+    <h2>Enlaces para enviar por correo</h2>
+    <button type="button" onclick="mostrarEnlaces()">Generar Enlaces</button>
+    <ul id="listaEnlaces"></ul>
+
+    <hr>
+
+    <h2>Reporte de Resultados</h2>
+    <button type="button" onclick="generarReporte()">Ver Reporte</button>
+    <pre id="reporte"></pre>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
